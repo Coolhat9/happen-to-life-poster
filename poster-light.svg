@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18in" height="24in" viewBox="0 0 1800 2400">
+<title>HAPPEN TO LIFE! A High Agency poster for kids</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD3FF"/><stop offset="1" stop-color="#FFE9B8"/></linearGradient><clipPath id="hero"><rect x="100" y="478" width="1600" height="452" rx="40"/></clipPath><pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="3.2" fill="#F5D99A"/></pattern></defs>
+<rect width="1800" height="2400" fill="#FFF3D6"/><rect width="1800" height="2400" fill="url(#dots)"/>
+<rect x="28" y="28" width="1744" height="2344" rx="50" fill="none" stroke="#1B2A4A" stroke-width="10"/>
+<rect x="650.0" y="78" width="500" height="58" rx="29" fill="#1B2A4A"/>
+<text x="900.0" y="119" font-family="Poppins" font-weight="700" font-size="27" fill="#FFC933" text-anchor="middle" letter-spacing="3">HIGH AGENCY  ·  A POSTER FOR KIDS</text>
+<text x="909.0" y="399" font-family="Anton" font-size="270" fill="#1B2A4A" text-anchor="middle" >HAPPEN TO LIFE!</text>
+<text x="900.0" y="390" font-family="Anton" font-size="270" fill="#FF8A1F" text-anchor="middle" stroke="#1B2A4A" stroke-width="9" paint-order="stroke" stroke-linejoin="round">HAPPEN TO LIFE!</text>
+<text x="900.0" y="450" font-family="Poppins" font-weight="700" font-size="46" fill="#1B2A4A" text-anchor="middle" >Don’t let life happen to you. Be a HIGH AGENCY kid!</text>
+<rect x="109" y="487" width="1600" height="452" rx="40" fill="#1B2A4A"/>
+<rect x="100" y="478" width="1600" height="452" rx="40" fill="url(#sky)"/>
+<g clip-path="url(#hero)">
+<path d="M1440,680 L2338,617 L2338,743Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L2294,965 L2245,1082Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L2119,1270 L2030,1359Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1842,1485 L1725,1534Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1503,1578 L1377,1578Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1155,1534 L1038,1485Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L850,1359 L761,1270Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L635,1082 L586,965Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L542,743 L542,617Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L586,395 L635,278Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L761,90 L850,1Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1038,-125 L1155,-174Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1377,-218 L1503,-218Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L1725,-174 L1842,-125Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L2030,1 L2119,90Z" fill="#fff" opacity="0.28"/>
+<path d="M1440,680 L2245,278 L2294,395Z" fill="#fff" opacity="0.28"/>
+<circle cx="1440" cy="680" r="135" fill="#FFC933" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="1400.4" cy="688" r="21.599999999999998" fill="#1B2A4A"/><circle cx="1479.6" cy="688" r="21.599999999999998" fill="#1B2A4A"/><circle cx="1405.8" cy="682.6" r="5.4" fill="#fff"/><circle cx="1485.0" cy="682.6" r="5.4" fill="#fff"/><path d="M1407.6,716.8 Q1440,752.8 1472.4,716.8" fill="none" stroke="#1B2A4A" stroke-width="9.0" stroke-linecap="round"/>
+<g transform="translate(150,770) scale(0.8)" stroke="#1B2A4A" stroke-width="6"><path d="M0,40 Q-5,0 35,5 Q50,-35 90,-5 Q130,-15 130,25 Q140,50 100,50 H20 Q-5,55 0,40Z" fill="#fff"/></g>
+<g transform="translate(720,520) scale(0.7)" stroke="#1B2A4A" stroke-width="6"><path d="M0,40 Q-5,0 35,5 Q50,-35 90,-5 Q130,-15 130,25 Q140,50 100,50 H20 Q-5,55 0,40Z" fill="#fff"/></g>
+<g transform="translate(1130,560) scale(0.55)" stroke="#1B2A4A" stroke-width="6"><path d="M0,40 Q-5,0 35,5 Q50,-35 90,-5 Q130,-15 130,25 Q140,50 100,50 H20 Q-5,55 0,40Z" fill="#fff"/></g>
+<path d="M100,830 Q400,730 700,810 T1300,785 T1700,815 V935 H100Z" fill="#59C46B" stroke="#1B2A4A" stroke-width="7"/>
+<path d="M100,880 Q500,820 900,870 T1700,860 V935 H100Z" fill="#3FA656" stroke="#1B2A4A" stroke-width="7"/>
+<path d="M100,902 H1700 V935 H100Z" fill="#7C8AA5"/><path d="M130,920 H1670" stroke="#fff" stroke-width="7" stroke-dasharray="46 40"/>
+<g transform="translate(250,212) scale(0.74)">
+<path d="M290,790 H440" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M330,840 H440" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M270,890 H440" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M880,590 C760,560 640,590 520,520 C560,600 560,650 520,700 C640,690 780,700 860,680Z" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="7" stroke-linejoin="round"/>
+<polygon points="696.6,587.6 702.3,613.1 727.6,619.7 705.1,633.0 706.7,659.2 687.0,641.8 662.7,651.4 673.1,627.4 656.4,607.2 682.5,609.6" fill="#FFC933" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="720" cy="880" r="52" fill="#fff" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="16"/><circle cx="720" cy="880" r="44" fill="none" stroke="#FF8A1F" stroke-width="7"/><line x1="720" y1="880" x2="764.0" y2="880.0" stroke="#1B2A4A" stroke-width="4"/><line x1="720" y1="880" x2="742.0" y2="918.1" stroke="#1B2A4A" stroke-width="4"/><line x1="720" y1="880" x2="698.0" y2="918.1" stroke="#1B2A4A" stroke-width="4"/><line x1="720" y1="880" x2="676.0" y2="880.0" stroke="#1B2A4A" stroke-width="4"/><line x1="720" y1="880" x2="698.0" y2="841.9" stroke="#1B2A4A" stroke-width="4"/><line x1="720" y1="880" x2="742.0" y2="841.9" stroke="#1B2A4A" stroke-width="4"/><circle cx="720" cy="880" r="12" fill="#FFC933" stroke="#1B2A4A" stroke-width="6"/>
+<circle cx="768" cy="878" r="52" fill="none"/>
+<circle cx="1010" cy="830" r="100" fill="#fff" fill-opacity="0.35" stroke="#1B2A4A" stroke-width="16"/><circle cx="1010" cy="830" r="92" fill="none" stroke="#FF8A1F" stroke-width="7"/><line x1="1010" y1="830" x2="1102.0" y2="830.0" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="1084.4" y2="884.1" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="1038.4" y2="917.5" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="981.6" y2="917.5" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="935.6" y2="884.1" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="918.0" y2="830.0" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="935.6" y2="775.9" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="981.6" y2="742.5" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="1038.4" y2="742.5" stroke="#1B2A4A" stroke-width="4"/><line x1="1010" y1="830" x2="1084.4" y2="775.9" stroke="#1B2A4A" stroke-width="4"/><circle cx="1010" cy="830" r="12" fill="#FFC933" stroke="#1B2A4A" stroke-width="6"/>
+<path d="M720,880 L800,830 L985,790 M800,830 L795,705" stroke="#1B2A4A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M720,880 L800,830 L985,790 M800,830 L795,705" stroke="#3D7BFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M958,690 L1010,830" stroke="#1B2A4A" stroke-width="20" stroke-linecap="round"/><path d="M958,690 L1010,830" stroke="#3D7BFF" stroke-width="9" stroke-linecap="round"/>
+<path d="M925,676 L995,672" stroke="#1B2A4A" stroke-width="16" stroke-linecap="round"/><circle cx="925" cy="676" r="14" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5"/><circle cx="995" cy="672" r="14" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5"/>
+<rect x="745" y="684" width="110" height="26" rx="13" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="6"/>
+<path d="M1010,830 L1060,905" stroke="#1B2A4A" stroke-width="12" stroke-linecap="round"/><rect x="1038" y="898" width="52" height="16" rx="8" fill="#FFC933" stroke="#1B2A4A" stroke-width="5"/>
+<path d="M815,690 L905,585" stroke="#1B2A4A" stroke-width="82" stroke-linecap="round"/><path d="M815,690 L905,585" stroke="#17B3A3" stroke-width="68" stroke-linecap="round"/>
+<polygon points="878.0,620.0 883.3,632.7 897.0,633.8 886.6,642.8 889.8,656.2 878.0,649.0 866.2,656.2 869.4,642.8 859.0,633.8 872.7,632.7" fill="#FFC933" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M820,695 L930,745 L1050,890" stroke="#1B2A4A" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M820,695 L930,745 L1050,890" stroke="#7B5CFF" stroke-width="31" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<ellipse cx="1062" cy="892" rx="30" ry="16" fill="#FF8A1F" stroke="#1B2A4A" stroke-width="6"/>
+<path d="M900,600 L965,675" stroke="#1B2A4A" stroke-width="34" stroke-linecap="round"/><path d="M900,600 L965,675" stroke="#F2B48A" stroke-width="22" stroke-linecap="round"/>
+<circle cx="935" cy="520" r="62" fill="#F2B48A" stroke="#1B2A4A" stroke-width="7"/>
+<path d="M872,512 Q860,452 920,448 Q1000,442 998,512 Q960,480 872,512Z" fill="#1B2A4A"/>
+<path d="M885,462 L872,420 L915,448 L930,410 L950,448 L985,420 L980,462Z" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="928.0" cy="528" r="8.4" fill="#1B2A4A"/><circle cx="972.0" cy="528" r="8.4" fill="#1B2A4A"/><circle cx="931.0" cy="525.0" r="3.0" fill="#fff"/><circle cx="975.0" cy="525.0" r="3.0" fill="#fff"/><path d="M932.0,542.0 Q950,566.0 968.0,542.0 Z" fill="#fff" stroke="#1B2A4A" stroke-width="4.0" stroke-linejoin="round"/><path d="M912.0,508.0 L940.0,516.0 M988.0,508.0 L960.0,516.0" stroke="#1B2A4A" stroke-width="5.0" stroke-linecap="round"/>
+</g>
+<path d="M170,545 h400 q50,0 50,50 v20 q0,50 -50,50 h-250 l-60,52 l12,-52 h-102 q-50,0 -50,-50 v-20 q0,-50 50,-50Z" fill="#fff" stroke="#1B2A4A" stroke-width="7" stroke-linejoin="round"/>
+<text x="395" y="618" font-family="Poppins" font-weight="700" font-size="46" fill="#1B2A4A" text-anchor="middle" >I’ll figure it out!</text>
+</g>
+<rect x="100" y="478" width="1600" height="452" rx="40" fill="none" stroke="#1B2A4A" stroke-width="9"/>
+<rect x="109.0" y="969" width="480" height="190" rx="36" fill="#1B2A4A"/><rect x="100.0" y="960" width="480" height="190" rx="36" fill="#FFC933" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(180.0,1058) scale(0.9)"><path d="M0,-50 C-34,-50 -42,-14 -22,6 C-14,14 -14,22 -14,28 H14 C14,22 14,14 22,6 C42,-14 34,-50 0,-50Z" fill="#FFC933" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/><rect x="-14" y="28" width="28" height="9" rx="3" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><rect x="-10" y="37" width="20" height="9" rx="3" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><path d="M-8,10 V-6 L0,2 L8,-6 V10" fill="none" stroke="#FF8A1F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-52,-30 L-66,-38 M52,-30 L66,-38 M0,-66 V-80" stroke="#1B2A4A" stroke-width="6" stroke-linecap="round"/></g>
+<text x="270.0" y="1028" font-family="Anton" font-size="48" fill="#1B2A4A" text-anchor="start" >THINK CLEARLY</text>
+<text x="270.0" y="1068" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >Ask smart questions.</text>
+<text x="270.0" y="1100" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >See the real problem.</text>
+<circle cx="620.0" cy="1055" r="30" fill="#1B2A4A"/><path d="M606.0,1055 h28 M620.0,1041 v28" stroke="#FFC933" stroke-width="8" stroke-linecap="round"/>
+<rect x="669.0" y="969" width="480" height="190" rx="36" fill="#1B2A4A"/><rect x="660.0" y="960" width="480" height="190" rx="36" fill="#9BE7DC" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(740.0,1058) scale(0.9)"><path d="M0,-62 C26,-40 30,-6 22,28 H-22 C-30,-6 -26,-40 0,-62Z" fill="#fff" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/><circle cx="0" cy="-18" r="12" fill="#3D7BFF" stroke="#1B2A4A" stroke-width="5"/><path d="M-22,6 L-44,34 L-22,26Z M22,6 L44,34 L22,26Z" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/><path d="M-12,34 Q0,74 12,34Z" fill="#FF8A1F" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/></g>
+<text x="830.0" y="1028" font-family="Anton" font-size="48" fill="#1B2A4A" text-anchor="start" >JUST START</text>
+<text x="830.0" y="1068" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >Don’t wait for</text>
+<text x="830.0" y="1100" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >permission. Take the</text>
+<text x="830.0" y="1132" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >first step today.</text>
+<circle cx="1180.0" cy="1055" r="30" fill="#1B2A4A"/><path d="M1166.0,1055 h28 M1180.0,1041 v28" stroke="#FFC933" stroke-width="8" stroke-linecap="round"/>
+<rect x="1229.0" y="969" width="480" height="190" rx="36" fill="#1B2A4A"/><rect x="1220.0" y="960" width="480" height="190" rx="36" fill="#FFC1D4" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(1300.0,1058) scale(0.9)"><path d="M-48,-30 Q-22,-44 4,-30 Q-22,-16 -48,-30Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><path d="M-48,-30 L-60,-38 V-22Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="4"/><path d="M-48,0 Q-22,-14 4,0 Q-22,14 -48,0Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><path d="M-48,0 L-60,-8 V8Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="4"/><path d="M-48,30 Q-22,16 4,30 Q-22,44 -48,30Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><path d="M-48,30 L-60,22 V38Z" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="4"/><path d="M52,0 Q22,-20 -8,0 Q22,20 52,0Z" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round" transform="translate(14,0)"/><path d="M66,0 L82,-12 V12Z" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round" transform="translate(14,0)"/><circle cx="48" cy="-3" r="5" fill="#1B2A4A"/></g>
+<text x="1390.0" y="1028" font-family="Anton" font-size="42" fill="#1B2A4A" text-anchor="start" >DARE TO DISAGREE</text>
+<text x="1390.0" y="1068" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >Good ideas can look</text>
+<text x="1390.0" y="1100" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >weird. Be brave, be</text>
+<text x="1390.0" y="1132" font-family="Poppins" font-weight="500" font-size="25" fill="#1B2A4A" text-anchor="start" >different.</text>
+<rect x="100" y="1176" width="1600" height="70" rx="35" fill="#1B2A4A"/>
+<text x="900.0" y="1222" font-family="Poppins" font-weight="700" font-size="34" fill="#fff" text-anchor="middle" >ALL 3 WHEELS TOGETHER = HIGH AGENCY: you make things happen!</text>
+<polygon points="150.0,1187.0 156.3,1202.3 172.8,1203.6 160.3,1214.3 164.1,1230.4 150.0,1221.8 135.9,1230.4 139.7,1214.3 127.2,1203.6 143.7,1202.3" fill="#FFC933" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="1650.0,1187.0 1656.3,1202.3 1672.8,1203.6 1660.3,1214.3 1664.1,1230.4 1650.0,1221.8 1635.9,1230.4 1639.7,1214.3 1627.2,1203.6 1643.7,1202.3" fill="#FFC933" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/>
+<text x="100" y="1320" font-family="Anton" font-size="60" fill="#1B2A4A" text-anchor="start" >5 SECRET RULES OF HIGH-AGENCY KIDS</text>
+<rect x="109" y="1349" width="300" height="345" rx="30" fill="#1B2A4A"/><rect x="100" y="1340" width="300" height="345" rx="30" fill="#FFE08A" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="144" cy="1384" r="26" fill="#1B2A4A"/><text x="144" y="1395" font-family="Anton" font-size="32" fill="#FFC933" text-anchor="middle" >1</text>
+<g transform="translate(250.0,1432) scale(0.8)"><circle cx="-22" cy="0" r="30" fill="#FFC933" stroke="#1B2A4A" stroke-width="6"/><circle cx="-22" cy="0" r="11" fill="#FFF3D6" stroke="#1B2A4A" stroke-width="5"/><path d="M6,0 H52 M38,0 V22 M52,0 V16" stroke="#1B2A4A" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M6,0 H52 M38,0 V22 M52,0 V16" stroke="#FFC933" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+<text x="250.0" y="1518" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >NO PROBLEM IS</text>
+<text x="250.0" y="1558" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >UNSOLVABLE</text>
+<text x="250.0" y="1608" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >If physics allows it,</text>
+<text x="250.0" y="1638" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >someone can solve it.</text>
+<text x="250.0" y="1668" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Why not you?</text>
+<rect x="434" y="1349" width="300" height="345" rx="30" fill="#1B2A4A"/><rect x="425" y="1340" width="300" height="345" rx="30" fill="#BFEFD0" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="469" cy="1384" r="26" fill="#1B2A4A"/><text x="469" y="1395" font-family="Anton" font-size="32" fill="#FFC933" text-anchor="middle" >2</text>
+<g transform="translate(575.0,1432) scale(0.8)"><path d="M-45,40 C-45,0 35,25 20,-10 C10,-35 -40,-20 -10,-45" fill="none" stroke="#1B2A4A" stroke-width="16" stroke-linecap="round"/><path d="M-45,40 C-45,0 35,25 20,-10 C10,-35 -40,-20 -10,-45" fill="none" stroke="#FFC933" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/><path d="M-10,-45 V-75" stroke="#1B2A4A" stroke-width="6"/><path d="M-10,-75 H22 L12,-64 L22,-53 H-10Z" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/></g>
+<text x="575.0" y="1518" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >THERE’S NO ONE</text>
+<text x="575.0" y="1558" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >“RIGHT WAY”</text>
+<text x="575.0" y="1608" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Try things. Keep what</text>
+<text x="575.0" y="1638" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >works for you!</text>
+<rect x="759" y="1349" width="300" height="345" rx="30" fill="#1B2A4A"/><rect x="750" y="1340" width="300" height="345" rx="30" fill="#C9D8FF" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="794" cy="1384" r="26" fill="#1B2A4A"/><text x="794" y="1395" font-family="Anton" font-size="32" fill="#FFC933" text-anchor="middle" >3</text>
+<g transform="translate(900.0,1432) scale(0.8)"><circle cx="0" cy="-34" r="20" fill="#F2B48A" stroke="#1B2A4A" stroke-width="6"/><path d="M-28,50 V-2 Q-28,-10 -18,-10 H18 Q28,-10 28,-2 V50Z" fill="#3D7BFF" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/><circle cx="38" cy="-52" r="24" fill="#FFC933" stroke="#1B2A4A" stroke-width="5"/><text x="38" y="-42" font-family="Poppins" font-weight="700" font-size="34" fill="#1B2A4A" text-anchor="middle" >?</text></g>
+<text x="900.0" y="1518" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >THERE ARE NO</text>
+<text x="900.0" y="1558" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >GROWN-UPS</text>
+<text x="900.0" y="1608" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Everyone is figuring it</text>
+<text x="900.0" y="1638" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >out. Heroes are just</text>
+<text x="900.0" y="1668" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >people!</text>
+<rect x="1084" y="1349" width="300" height="345" rx="30" fill="#1B2A4A"/><rect x="1075" y="1340" width="300" height="345" rx="30" fill="#FFC1D4" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="1119" cy="1384" r="26" fill="#1B2A4A"/><text x="1119" y="1395" font-family="Anton" font-size="32" fill="#FFC933" text-anchor="middle" >4</text>
+<g transform="translate(1225.0,1432) scale(0.8)"><rect x="-58" y="-6" width="26" height="26" rx="5" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><rect x="-26" y="-6" width="26" height="26" rx="5" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><rect x="38" y="-6" width="26" height="26" rx="5" fill="#D5DCE8" stroke="#1B2A4A" stroke-width="5"/><polygon points="23.8,-67.6 31.1,-39.6 59.4,-33.3 35.0,-17.7 37.7,11.1 15.4,-7.3 -11.2,4.2 -0.6,-22.7 -19.7,-44.4 9.1,-42.7" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/><circle cx="5.899999999999999" cy="-24" r="2.97" fill="#1B2A4A"/><circle cx="30.1" cy="-24" r="2.97" fill="#1B2A4A"/><circle cx="7.549999999999999" cy="-25.65" r="1.6500000000000001" fill="#fff"/><circle cx="31.75" cy="-25.65" r="1.6500000000000001" fill="#fff"/><path d="M8.1,-15.2 Q18,-4.199999999999999 27.9,-15.2" fill="none" stroke="#1B2A4A" stroke-width="2.75" stroke-linecap="round"/></g>
+<text x="1225.0" y="1518" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >THERE’S NO</text>
+<text x="1225.0" y="1558" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >“NORMAL”</text>
+<text x="1225.0" y="1608" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Weird is memorable.</text>
+<text x="1225.0" y="1638" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Be the odd one out!</text>
+<rect x="1409" y="1349" width="300" height="345" rx="30" fill="#1B2A4A"/><rect x="1400" y="1340" width="300" height="345" rx="30" fill="#FFD3A6" stroke="#1B2A4A" stroke-width="7"/>
+<circle cx="1444" cy="1384" r="26" fill="#1B2A4A"/><text x="1444" y="1395" font-family="Anton" font-size="32" fill="#FFC933" text-anchor="middle" >5</text>
+<g transform="translate(1550.0,1432) scale(0.8)"><circle cx="0" cy="0" r="50" fill="#fff" stroke="#1B2A4A" stroke-width="7"/><path d="M0,0 V-30 M0,0 L22,12" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/><circle cx="0" cy="0" r="6" fill="#FF8A1F"/><rect x="-2.5" y="-46" width="5" height="9" fill="#1B2A4A" transform="rotate(0)"/><rect x="-2.5" y="-46" width="5" height="9" fill="#1B2A4A" transform="rotate(90)"/><rect x="-2.5" y="-46" width="5" height="9" fill="#1B2A4A" transform="rotate(180)"/><rect x="-2.5" y="-46" width="5" height="9" fill="#1B2A4A" transform="rotate(270)"/><path d="M-34,-42 L-50,-56 M34,-42 L50,-56" stroke="#1B2A4A" stroke-width="7" stroke-linecap="round"/><circle cx="-52" cy="-54" r="12" fill="#FF8A1F" stroke="#1B2A4A" stroke-width="5"/><circle cx="52" cy="-54" r="12" fill="#FF8A1F" stroke="#1B2A4A" stroke-width="5"/></g>
+<text x="1550.0" y="1518" font-family="Anton" font-size="36" fill="#1B2A4A" text-anchor="middle" >THERE’S ONLY NOW</text>
+<text x="1550.0" y="1568" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >Your life is made of</text>
+<text x="1550.0" y="1598" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >right-nows. Start</text>
+<text x="1550.0" y="1628" font-family="Poppins" font-weight="500" font-size="23" fill="#1B2A4A" text-anchor="middle" >today!</text>
+<text x="100" y="1761" font-family="Anton" font-size="60" fill="#1B2A4A" text-anchor="start" >ESCAPE THE 5 LOW-AGENCY TRAPS</text>
+<rect x="109" y="1790" width="300" height="360" rx="30" fill="#1B2A4A"/><rect x="100" y="1781" width="300" height="360" rx="30" fill="#DDE4EE" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(250.0,1863) scale(0.82)"><path d="M-70,30 Q-90,-10 -50,-14 Q-45,-55 0,-48 Q40,-62 62,-22 Q96,-14 82,28 Q70,48 40,44 H-44 Q-66,50 -70,30Z" fill="#B9C4D6" stroke="#1B2A4A" stroke-width="6"/><circle cx="-19.8" cy="-4" r="7.56" fill="#1B2A4A"/><circle cx="19.8" cy="-4" r="7.56" fill="#1B2A4A"/><circle cx="-17.1" cy="-6.7" r="2.7" fill="#fff"/><circle cx="22.5" cy="-6.7" r="2.7" fill="#fff"/><path d="M-16.2,10.4 Q0,28.4 16.2,10.4" fill="none" stroke="#1B2A4A" stroke-width="4.5" stroke-linecap="round"/><path d="M-60,66 H-20 M-8,66 H50 M-40,82 H20" stroke="#B9C4D6" stroke-width="9" stroke-linecap="round"/></g>
+<text x="250.0" y="1973" font-family="Anton" font-size="38" fill="#1B2A4A" text-anchor="middle" >THE FOG</text>
+<text x="250.0" y="1999" font-family="Poppins" font-weight="500" font-size="19" fill="#44506B" text-anchor="middle" >(Vague Trap)</text>
+<rect x="122" y="2015" width="256" height="36" rx="18" fill="#1B2A4A"/><text x="250.0" y="2040" font-family="Poppins" font-weight="700" font-size="18" fill="#FFC933" text-anchor="middle" letter-spacing="2">HOW TO ESCAPE</text>
+<text x="250.0" y="2082" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Write it down. Ask</text>
+<text x="250.0" y="2110" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >sharper questions.</text>
+<rect x="434" y="1790" width="300" height="360" rx="30" fill="#1B2A4A"/><rect x="425" y="1781" width="300" height="360" rx="30" fill="#D8CCFF" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(575.0,1863) scale(0.82)"><path d="M-60,10 C-70,-50 10,-60 40,-30 C80,-6 40,50 0,40 C-50,30 -30,-30 10,-20 C40,-12 20,20 0,12" fill="none" stroke="#1B2A4A" stroke-width="22" stroke-linecap="round"/><path d="M-60,10 C-70,-50 10,-60 40,-30 C80,-6 40,50 0,40 C-50,30 -30,-30 10,-20 C40,-12 20,20 0,12" fill="none" stroke="#7B5CFF" stroke-width="11" stroke-linecap="round"/><circle cx="-16" cy="-4" r="13" fill="#fff" stroke="#1B2A4A" stroke-width="5"/><circle cx="22" cy="-4" r="13" fill="#fff" stroke="#1B2A4A" stroke-width="5"/><circle cx="-13" cy="-2" r="5" fill="#1B2A4A"/><circle cx="25" cy="-2" r="5" fill="#1B2A4A"/></g>
+<text x="575.0" y="1973" font-family="Anton" font-size="38" fill="#1B2A4A" text-anchor="middle" >THE TANGLE</text>
+<text x="575.0" y="1999" font-family="Poppins" font-weight="500" font-size="19" fill="#44506B" text-anchor="middle" >(Midwit Trap)</text>
+<rect x="447" y="2015" width="256" height="36" rx="18" fill="#1B2A4A"/><text x="575.0" y="2040" font-family="Poppins" font-weight="700" font-size="18" fill="#FFC933" text-anchor="middle" letter-spacing="2">HOW TO ESCAPE</text>
+<text x="575.0" y="2082" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Try the simple thing</text>
+<text x="575.0" y="2110" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >first. Flip the problem!</text>
+<rect x="759" y="1790" width="300" height="360" rx="30" fill="#1B2A4A"/><rect x="750" y="1781" width="300" height="360" rx="30" fill="#E6F49A" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(900.0,1863) scale(0.82)"><path d="M-62,-10 Q-60,-52 0,-52 Q62,-52 62,-10 V40 Q62,62 46,52 Q44,34 32,34 Q22,34 22,52 Q22,82 6,82 Q-8,82 -8,52 Q-8,36 -22,36 Q-32,36 -32,52 Q-34,66 -48,58 Q-62,50 -62,30Z" fill="#C5DB3C" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/><circle cx="-19.8" cy="-12" r="7.56" fill="#1B2A4A"/><circle cx="19.8" cy="-12" r="7.56" fill="#1B2A4A"/><circle cx="-17.1" cy="-14.7" r="2.7" fill="#fff"/><circle cx="22.5" cy="-14.7" r="2.7" fill="#fff"/><path d="M-16.2,11.400000000000002 Q0,-3.0 16.2,11.400000000000002" fill="none" stroke="#1B2A4A" stroke-width="4.5" stroke-linecap="round"/><path d="M-32.4,-28.2 L-9.0,-21.0 M32.4,-28.2 L9.0,-21.0" stroke="#1B2A4A" stroke-width="4.5" stroke-linecap="round"/></g>
+<text x="900.0" y="1973" font-family="Anton" font-size="38" fill="#1B2A4A" text-anchor="middle" >THE GLUE</text>
+<text x="900.0" y="1999" font-family="Poppins" font-weight="500" font-size="19" fill="#44506B" text-anchor="middle" >(Attachment Trap)</text>
+<rect x="772" y="2015" width="256" height="36" rx="18" fill="#1B2A4A"/><text x="900.0" y="2040" font-family="Poppins" font-weight="700" font-size="18" fill="#FFC933" text-anchor="middle" letter-spacing="2">HOW TO ESCAPE</text>
+<text x="900.0" y="2082" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Ask: what would I do if I</text>
+<text x="900.0" y="2110" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >were 10× braver?</text>
+<rect x="1084" y="1790" width="300" height="360" rx="30" fill="#1B2A4A"/><rect x="1075" y="1781" width="300" height="360" rx="30" fill="#FFC1D4" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(1225.0,1863) scale(0.82)"><circle cx="0" cy="0" r="58" fill="#FF5C8A" stroke="#1B2A4A" stroke-width="6"/><circle cx="-22" cy="-10" r="16" fill="#fff" stroke="#1B2A4A" stroke-width="5"/><path d="M-22,-10 m0,0 a3,3 0 1 1 3,3 a7,7 0 1 1 -7,-7 a11,11 0 1 1 11,11" fill="none" stroke="#1B2A4A" stroke-width="3.5"/><circle cx="22" cy="-10" r="16" fill="#fff" stroke="#1B2A4A" stroke-width="5"/><path d="M22,-10 m0,0 a3,3 0 1 1 3,3 a7,7 0 1 1 -7,-7 a11,11 0 1 1 11,11" fill="none" stroke="#1B2A4A" stroke-width="3.5"/><path d="M-20,24 Q-10,14 0,24 Q10,34 20,24" fill="none" stroke="#1B2A4A" stroke-width="5" stroke-linecap="round"/><path d="M-72,-40 a82,82 0 0 1 60,-42" fill="none" stroke="#1B2A4A" stroke-width="7" stroke-linecap="round"/><polygon points="-6,-90 -22,-72 -2,-70" fill="#1B2A4A"/></g>
+<text x="1225.0" y="1973" font-family="Anton" font-size="38" fill="#1B2A4A" text-anchor="middle" >THE LOOP</text>
+<text x="1225.0" y="1999" font-family="Poppins" font-weight="500" font-size="19" fill="#44506B" text-anchor="middle" >(Rumination Trap)</text>
+<rect x="1097" y="2015" width="256" height="36" rx="18" fill="#1B2A4A"/><text x="1225.0" y="2040" font-family="Poppins" font-weight="700" font-size="18" fill="#FFC933" text-anchor="middle" letter-spacing="2">HOW TO ESCAPE</text>
+<text x="1225.0" y="2082" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Stop “what-if-ing.”</text>
+<text x="1225.0" y="2110" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Run a tiny experiment.</text>
+<rect x="1409" y="1790" width="300" height="360" rx="30" fill="#1B2A4A"/><rect x="1400" y="1781" width="300" height="360" rx="30" fill="#BFE6FF" stroke="#1B2A4A" stroke-width="7"/>
+<g transform="translate(1550.0,1863) scale(0.82)"><path d="M-82,60 L-18,-56 L10,-8 L34,-40 L86,60Z" fill="#8AA2D1" stroke="#1B2A4A" stroke-width="6" stroke-linejoin="round"/><path d="M-18,-56 L-40,-18 L-24,-24 L-12,-10 L0,-26Z" fill="#fff" stroke="#1B2A4A" stroke-width="5" stroke-linejoin="round"/><circle cx="-16.7" cy="24" r="7.14" fill="#1B2A4A"/><circle cx="20.7" cy="24" r="7.14" fill="#1B2A4A"/><circle cx="-14.149999999999999" cy="21.45" r="2.55" fill="#fff"/><circle cx="23.25" cy="21.45" r="2.55" fill="#fff"/><path d="M-13.299999999999999,46.099999999999994 Q2,32.5 17.299999999999997,46.099999999999994" fill="none" stroke="#1B2A4A" stroke-width="4.25" stroke-linecap="round"/><path d="M-28.599999999999998,8.700000000000001 L-6.5,15.5 M32.599999999999994,8.700000000000001 L10.5,15.5" stroke="#1B2A4A" stroke-width="4.25" stroke-linecap="round"/><path d="M-18,-56 V-90" stroke="#1B2A4A" stroke-width="5"/><path d="M-18,-90 H12 L4,-80 L12,-70 H-18Z" fill="#FF8A1F" stroke="#1B2A4A" stroke-width="4" stroke-linejoin="round"/></g>
+<text x="1550.0" y="1973" font-family="Anton" font-size="38" fill="#1B2A4A" text-anchor="middle" >THE MOUNTAIN</text>
+<text x="1550.0" y="1999" font-family="Poppins" font-weight="500" font-size="19" fill="#44506B" text-anchor="middle" >(Overwhelm Trap)</text>
+<rect x="1422" y="2015" width="256" height="36" rx="18" fill="#1B2A4A"/><text x="1550.0" y="2040" font-family="Poppins" font-weight="700" font-size="18" fill="#FFC933" text-anchor="middle" letter-spacing="2">HOW TO ESCAPE</text>
+<text x="1550.0" y="2082" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Make it a video game.</text>
+<text x="1550.0" y="2110" font-family="Poppins" font-weight="500" font-size="22" fill="#1B2A4A" text-anchor="middle" >Find Level 1.</text>
+<rect x="100" y="2165" width="1600" height="131" rx="36" fill="#1B2A4A"/>
+<text x="140" y="2226.5" font-family="Anton" font-size="50" fill="#FFC933" text-anchor="start" >TODAY’S</text>
+<text x="140" y="2280.5" font-family="Anton" font-size="50" fill="#FFC933" text-anchor="start" >MISSION</text>
+<circle cx="404" cy="2202.5" r="22" fill="#FFC933"/><text x="404" y="2213.5" font-family="Anton" font-size="28" fill="#1B2A4A" text-anchor="middle" >1</text>
+<text x="436" y="2198.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >Pick something</text>
+<text x="436" y="2226.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >you care about</text>
+<circle cx="667" cy="2202.5" r="22" fill="#FFC933"/><text x="667" y="2213.5" font-family="Anton" font-size="28" fill="#1B2A4A" text-anchor="middle" >2</text>
+<text x="699" y="2198.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >Write 10 things</text>
+<text x="699" y="2226.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >you could do</text>
+<circle cx="930" cy="2202.5" r="22" fill="#FFC933"/><text x="930" y="2213.5" font-family="Anton" font-size="28" fill="#1B2A4A" text-anchor="middle" >3</text>
+<text x="962" y="2198.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >Choose ONE of</text>
+<text x="962" y="2226.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >them</text>
+<circle cx="1193" cy="2202.5" r="22" fill="#FFC933"/><text x="1193" y="2213.5" font-family="Anton" font-size="28" fill="#1B2A4A" text-anchor="middle" >4</text>
+<text x="1225" y="2198.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >Break it into</text>
+<text x="1225" y="2226.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >tiny steps</text>
+<circle cx="1456" cy="2202.5" r="22" fill="#FFC933"/><text x="1456" y="2213.5" font-family="Anton" font-size="28" fill="#1B2A4A" text-anchor="middle" >5</text>
+<text x="1488" y="2198.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >DO IT! Then</text>
+<text x="1488" y="2226.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >repeat</text>
+<text x="1488" y="2254.5" font-family="Poppins" font-weight="700" font-size="22" fill="#fff" text-anchor="start" >tomorrow</text>
+<text x="900.0" y="2330" font-family="Poppins" font-weight="700" font-size="22" fill="#1B2A4A" text-anchor="middle" >Based on “High Agency in 30 Minutes” by George Mack · highagency.com</text>
+<text x="900.0" y="2358" font-family="Poppins" font-weight="500" font-size="18" fill="#44506B" text-anchor="middle" >Made for the poidh bounty · Free to download &amp; print · Design: CC BY 4.0</text>
+</svg>
